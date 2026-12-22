@@ -17,6 +17,17 @@ An embedded AI assistant that turns plain-language questions into live dashboard
 
 [Read the case study →](merchant-dashboard-agent/)
 
+### [AI-Safe Funnel Builder: Restore Points and an MCP Server](funnel-builder-mcp-server/)
+
+Restore points, draft-vs-live publishing and an OAuth-secured MCP server, so AI agents such as Claude Code can build and edit sales funnels without ever putting a live funnel at risk.
+
+- **Role:** Lead and sole engineer
+- **Timeframe:** About 6 weeks, 2026
+- **Stack:** Python, Django, PostgreSQL, Next.js, TypeScript, MCP, OAuth 2.1, Node.js
+- **Highlights:** 8 read + 18 write MCP tools · a restore point before every AI write · OAuth 2.1 with PKCE · 378 automated tests
+
+[Read the case study →](funnel-builder-mcp-server/)
+
 ### [Multi-Tenant Access Control for SaaS](multi-tenant-access-control-for-saas/)
 
 Custom roles and section-wise permissions per tenant, a cross-tenant support role and privilege-escalation guardrails for a schema-per-tenant payments SaaS.
